@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;application/src/main/wepapp/index.html&apos;" deleteContents="false" description="Delete resource &apos;application/src/main/wepapp/index.html&apos;" element1="/application/src/main/wepapp/index.html" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1761189832075"/>
+</session>

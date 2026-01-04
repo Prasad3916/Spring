@@ -1,0 +1,22 @@
+package com.api.service;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.api.entity.Products;
+
+@Service
+public class ServiceClass {
+
+	
+	List<Products> prod=new ArrayList<>(
+			Arrays.asList(
+				new Products(101,"Laptop","Hp"),
+				new Products(102,"Laptop","Hp"),
+				new Products(103,"Laptop","Hp"),
+				new Products(104,"Laptop","Hp")
+					));
+}

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:p="http://www.springframework.org/schema/p"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd
+                           http://www.springframework.org/schema/context
+                           http://www.springframework.org/schema/context/spring-context.xsd">
+    
+    <bean name="cus1" class="com.prasad.setterinjection.myfirstproject.Customer">
+    <property name="name">
+    	<value>Prasad</value>
+    </property>
+    <property name="contact">
+    	<value>+919346860695</value>
+    </property>
+    <property name="location">
+    	<value>Vijayawada</value>
+    </property>
+    <property name="list">
+    	<list>
+    		<value>Bhavani Prasad</value>
+    		<value>Venu Gopal</value>
+    		<value>Manvith</value>
+    		<value>Ammulu</value>
+    		<value>Yamini</value>
+    	</list>
+    </property>
+    <property name="set">
+    	<set>
+    		<value>Bhavani Prasad</value>
+    		<value>Venu Gopal</value>
+    		<value>Manvith</value>
+    		<value>Ammulu</value>
+    		<value>Yamini</value>
+    	</set>
+    </property>
+   	<property name="map">
+   		<map>
+   			<entry key="name" value="Bhavani Prasad"/>
+   			<entry key="age" value="21"/>
+   			<entry key="desg" value="JFSD"/>
+   			<entry key="salary" value="1000000"/>
+    		<entry key="location" value="Hyderabad"/>
+   		</map>
+   	</property>
+   	<property name="properties">
+   		<props>
+   			<prop key="name">Bhavani Prasad</prop>
+   			<prop key="age">21</prop>
+   			<prop key="desg">JFSD</prop>
+   			<prop key="salary">1000000</prop>
+   			<prop key="location">Hyderabad</prop>
+   		</props>
+   	</property>
+    </bean>
+    
+    
+<!--      <bean name="cus2" class="com.prasad.setterinjection.myfirstproject.Customer">
+		    <property name="name" value="Venu"/>
+		    <property name="contact" value="+917013267355"/>
+		    <property name="location" value="Hyderabad"/>
+    </bean>
+    
+     <bean name="cus3" class="com.prasad.setterinjection.myfirstproject.Customer" 
+	     p:name="Pavan" 
+	     p:contact="+917075035899"
+	     p:location="Germany"
+     />--> 
+     
+     
+     
+     <bean name="ord" class="com.prasad.setterinjection.myfirstproject.Order">
+     		<property name="productId">
+     			<value>039</value>
+     		</property>
+     		<property name="productName">
+     			<value>Apple MacBook</value> 
+     		</property>
+     		<!--<property name="customer">
+     			<ref bean="cus1"/>
+     		</property>-->
+     		<property name="customer" ref="cus1"/>
+     </bean>
+     
+    
+    
+</beans>

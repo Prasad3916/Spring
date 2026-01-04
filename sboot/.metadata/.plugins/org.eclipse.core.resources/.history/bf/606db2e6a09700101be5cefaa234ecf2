@@ -1,0 +1,18 @@
+package com.api.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.api.service.ServiceClass;
+
+
+@RestController 
+public class ControllerClass {
+	
+	ServiceClass sc;
+
+    @GetMapping("/")
+    public String getProducts() {
+        return "Welcome To Telusuko";
+    }
+}

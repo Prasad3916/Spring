@@ -1,0 +1,27 @@
+package com.api.controller;
+
+import java.util.List;
+import java.util.ArrayList;
+import java.util.Arrays;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.api.entity.Products;
+
+@RestController
+public class ControllerClass {
+
+	@Autowired
+	Products product;
+	
+	ArrayList<Products> products=new ArrayList<Products>(Arrays.asList(
+			new Products(101,"Laptop","Dell"),
+			new Products(102,"Laptop","Hp"),
+			new Products(102,"Laptop","Acer")
+			));
+	
+	public List<Products> getProducts(){
+		return products;
+	}
+}

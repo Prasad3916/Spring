@@ -1,0 +1,17 @@
+package com.internal.concept;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+//import com.internal.concept.beanlifecycle.Student;
+
+@SpringBootApplication
+public class ConceptApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ConceptApplication.class, args);
+		
+	}
+
+}
+ 

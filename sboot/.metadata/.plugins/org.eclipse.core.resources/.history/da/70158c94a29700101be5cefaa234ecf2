@@ -1,0 +1,5 @@
+package com.api.json.controller;
+
+public class ControllerImpl {
+
+}

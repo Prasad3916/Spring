@@ -1,0 +1,5 @@
+package com.api.json.entity;
+
+public class Product {
+
+}

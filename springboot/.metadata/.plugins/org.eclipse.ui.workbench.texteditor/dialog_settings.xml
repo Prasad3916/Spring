@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="hasShownOverlayPopupBefore" value="true"/>
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="Profile"/>
+			<item value="Mentors"/>
+			<item value="ms"/>
+			<item value="Mentor"/>
+			<item value="setProfileName"/>
+			<item value="mr"/>
+			<item value="student"/>
+			<item value="Student"/>
+			<item value="Students"/>
+		</list>
+		<list key="replacehistory">
+			<item value="Video"/>
+			<item value="Courses"/>
+			<item value="cs"/>
+			<item value="Mentors"/>
+			<item value="setVideoName"/>
+			<item value="cr"/>
+			<item value="mentor"/>
+			<item value="Mentor"/>
+		</list>
+	</section>
+</section>

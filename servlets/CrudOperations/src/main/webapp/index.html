@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+        
+
+        
+        button ,h2{
+            background-color: #4a6cf7;
+            color: white;
+            border: none;
+            padding: 14px 20px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+        }
+        h2{
+        margin-bottom:30px;
+        font-family:monospace;
+        text-align:center;
+        background-color:lime;
+        color:black;
+        }
+        
+        button:hover ,h2:hover{
+            background-color: #3b5be3;
+            color:white;
+        }
+        
+       
+            
+        @media (max-width: 600px) {
+            .row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    		<h2>Student Management System</h2>
+    		<button id="addUser">Add User</button>
+    		<button id="deleteUser">Delete User</button>
+    		<button id="updateUser">Update User</button>
+    		<button id="viewUser">View User</button>
+    </div>
+    
+    <script type="text/javascript">
+    	let addUser=document.getElementById("addUser");
+    	addUser.addEventListener("click",()=>{
+    		window.location.href="./adduser.html"
+    	}) 
+    	let deleteUser=document.getElementById("deleteUser");
+    	 deleteUser.addEventListener("click",()=>{
+    		window.location.href="./deleteuser.html"
+    	})
+    	let updateUser=document.getElementById("updateUser");
+    	 updateUser.addEventListener("click",()=>{
+    		window.location.href="./updateuser.html"
+    	})
+    	let viewUser=document.getElementById("viewUser");
+     	viewUser.addEventListener("click",()=>{
+    		window.location.href="./ViewUser"
+    	}) 
+    	console.log(addUser)
+    	console.log(deleteUser) 
+    	console.log(updateUser)
+    	console.log(viewUser)
+    </script>
+</body>
+</html>

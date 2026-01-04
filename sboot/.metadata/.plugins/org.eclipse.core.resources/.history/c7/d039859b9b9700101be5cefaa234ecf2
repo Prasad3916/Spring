@@ -1,0 +1,11 @@
+package com.api.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.api.entity.Products;
+
+public class ControllerClass {
+
+	@Autowired
+	Products product;
+}

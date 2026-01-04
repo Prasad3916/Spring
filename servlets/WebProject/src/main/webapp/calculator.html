@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 600px;
+            padding: 30px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #666;
+            font-size: 16px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+ /*        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #444;
+        } */
+        
+        form div{
+        display:flex;
+        flex-wrap: wrap;
+        justify-content:center;
+        
+        }
+        input {
+            width: 40%;
+            /* display:block; */
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            margin:10px;
+        }
+         
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #4a6cf7;
+            box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.1);
+        }
+        
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .row .form-group {
+            flex: 1;
+        }
+        
+        button {
+            background-color: #4a6cf7;
+            color: white;
+            border: none;
+            padding: 14px 20px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+        
+        button:hover {
+            background-color: #3b5be3;
+        }
+        
+        .required::after {
+            content: " *";
+            color: #ff4d4d;
+        }
+        
+        @media (max-width: 600px) {
+            .row {
+                flex-direction: column;
+                gap: 0;
+            }
+        }
+    </style>
+</head> 
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Is Even Or Odd</h1>
+        </div>
+        <form action="ArthmeticOperation">
+		            <div class="form-group">
+ 		               
+ 								<input type="number" id="num" name="number1" placeholder="Example : 99" autofocus>
+ 		                	<input type="number" id="num" name="number2" placeholder="Example : 99" autofocus>
+ 		                	 		                	
+ 		 		<input type="radio" id="num" name="op" value="+">
+ 		 		<input type="radio" id="num" name="op"  value="-">
+ 		 		<input type="radio" id="num" name="op"  value="*">
+ 		 		<input type="radio" id="num" name="op" value="/">
+ 		 		<input type="radio" id="num" name="op" value="%">
+ 		  	
+ 		        
+		            </div>
+            <button type="submit">Submit</button>
+        </form>
+        
+        
+        
+    </div>
+</body>
+</html>
